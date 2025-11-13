@@ -1,4 +1,4 @@
-# Todo List App
+# AI Created(obviously) Todo List App
 
 A simple drag-and-drop todo list application with parent-child item support. Built with React, Express, and Tailwind CSS.
 
@@ -198,9 +198,5 @@ When running with Docker, the services communicate through the Docker network. M
 ```bash
 docker-compose ps
 ```
-
-## License
-
-MIT
 
 
