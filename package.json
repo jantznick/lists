@@ -1,0 +1,16 @@
+{
+  "name": "lists",
+  "version": "1.0.0",
+  "description": "Simple drag-and-drop todo list application",
+  "scripts": {
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up",
+    "docker:down": "docker-compose down",
+    "docker:start": "docker-compose up -d",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start"
+  },
+  "keywords": ["todo", "list", "drag-drop", "react", "express"],
+  "author": "",
+  "license": "MIT"
+}
